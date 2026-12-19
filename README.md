@@ -7,6 +7,12 @@ O projeto tem duas partes:
 - **Tema** (`manifest.json`): deixa a interface do Chrome toda preta.
 - **Nova guia** (`nova-guia/`): substitui a página de nova aba e deixa os resultados do Google com fundo preto.
 
+## Antes e depois
+
+| Antes | Depois |
+| --- | --- |
+| ![Antes: nova guia padrão do Google](docs/antes.jpg) | ![Depois: nova guia All Black](docs/depois.jpg) |
+
 ## Baixar o projeto
 
 1. Abra [https://github.com/joaoAlves77/my-theme-black](https://github.com/joaoAlves77/my-theme-black).
