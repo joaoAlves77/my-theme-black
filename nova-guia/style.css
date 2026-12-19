@@ -1,0 +1,36 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #000 url("car.jpg") center / cover no-repeat fixed;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #fff;
+  overflow: hidden;
+}
+.overlay { position: fixed; inset: 0; background: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.05) 40%, rgba(0,0,0,.35)); pointer-events: none; }
+main { position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; padding-top: 18vh; gap: 36px; }
+.clock { font-size: 88px; font-weight: 300; letter-spacing: 2px; text-shadow: 0 2px 20px rgba(0,0,0,.5); }
+.search {
+  width: min(620px, 90vw); height: 52px; display: flex; align-items: center; gap: 12px; padding: 0 20px;
+  border-radius: 26px; background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.18);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+}
+.search:focus-within { background: rgba(0,0,0,.5); border-color: rgba(255,255,255,.35); }
+.search .icon { width: 20px; height: 20px; fill: rgba(255,255,255,.7); flex-shrink: 0; }
+.search input { flex: 1; background: none; border: 0; outline: 0; color: #fff; font-size: 16px; }
+.search input::placeholder { color: rgba(255,255,255,.6); }
+.shortcuts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 760px; }
+.tile { position: relative; width: 112px; padding: 14px 6px 10px; border-radius: 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-decoration: none; color: #fff; cursor: pointer; transition: background .15s; }
+.tile:hover { background: rgba(255,255,255,.1); }
+.tile .circle { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: rgba(0,0,0,.3); border: 1px solid rgba(255,255,255,.15); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 26px; font-weight: 300; }
+.tile img { width: 26px; height: 26px; }
+.tile span { font-size: 13px; text-shadow: 0 1px 6px rgba(0,0,0,.8); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tile .del { position: absolute; top: 4px; right: 6px; width: 20px; height: 20px; border-radius: 50%; border: 0; background: rgba(0,0,0,.5); color: #fff; font-size: 13px; line-height: 20px; cursor: pointer; opacity: 0; transition: opacity .15s; }
+.tile:hover .del { opacity: 1; }
+dialog { margin: auto; border: 1px solid rgba(255,255,255,.15); border-radius: 16px; background: #111; color: #fff; padding: 24px; width: 340px; }
+dialog::backdrop { background: rgba(0,0,0,.5); backdrop-filter: blur(4px); }
+dialog h3 { font-weight: 500; margin-bottom: 16px; }
+dialog input { width: 100%; padding: 10px 12px; margin-bottom: 10px; border-radius: 8px; border: 1px solid #333; background: #1c1c1c; color: #fff; outline: 0; font-size: 14px; }
+dialog input:focus { border-color: #666; }
+.actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 6px; }
+.actions button { padding: 8px 16px; border-radius: 8px; border: 0; cursor: pointer; font-size: 14px; background: #2a2a2a; color: #fff; }
+.actions button[type=submit] { background: #fff; color: #000; }

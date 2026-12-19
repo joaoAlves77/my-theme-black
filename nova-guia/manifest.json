@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Nova Guia",
+  "version": "1.5",
+  "description": "Nova guia com foto em tela cheia e atalhos transparentes.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage",
+    "favicon"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/search*",
+        "https://www.google.com.br/search*"
+      ],
+      "css": [
+        "google-preto.css"
+      ],
+      "js": [
+        "google-preto.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
